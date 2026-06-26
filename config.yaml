@@ -1,0 +1,65 @@
+---
+MinimumNights: 2
+CacheDir: /tmp/camp-search-cache
+CacheEnabled: true
+
+Campgrounds:
+
+  - Name: Dowdy Lake
+    Id: 231854
+    CampsitePhotosId: dowdy-lake
+    Favorites: [ 13, 14, 18, 33-35, 37, 47, 51-53 ]
+    Ignore: [ 5-10, 15-20, 24, 26-30, 39 ]
+    Skip: false
+
+  - Name: Chambers Lake
+    Id: 231853
+    CampsitePhotosId: chambers-lake
+    Favorites: [ 45, 48-51 ]
+    Skip: false
+
+  - Name: Glacier Basin (RMNP)
+    Id: 232462
+    CampsitePhotosId: glacier-basin
+    Favorites: [ 92-94 ]
+    Ignore: [ G001-G012 ]
+    Skip: false
+
+  - Name: Aspenglen (RMNP)
+    Id: 233187
+    CampsitePhotosId: aspenglen
+    Favorites: [ 17, 21 ]
+    Ignore: [ 6, 7, 9, 11, 19 ]
+    Skip: false
+
+  - Name: Pinon Flats (Sand Dunes)
+    Id: 234685
+    CampsitePhotosId: great-sand-dunes-national-park-pinon-flats
+    Favorites: [ ]
+    Ignore: [ ]
+    Skip: true
+
+  - Name: Olive Ridge (Allenspark)
+    Id: 232281
+    CampsitePhotosId: olive-ridge
+    Favorites: [ ]
+    Ignore: [ ]
+    Skip: false
+    
+  - Name: Pawnee
+    Id: 232282
+    CampsitePhotosId: pawnee
+    Favorites: [ ]
+    Ignore: [ ]
+    Skip: false
+
+Events:
+
+  - Name: 🇺🇸 Independence Day
+    Dates: 2026-07-04
+    
+  - Name: 🏐Volleyball Camp
+    Dates: 2026-08-12 to 2026-08-13
+
+  - Name: 📚 First Day of School
+    Dates: 2026-08-19
